@@ -1,96 +1,171 @@
 # Hi, I'm Diego Domínguez 👋
 
-### Computer Engineering Student | Software Development | Networks & Cybersecurity
+### Computer Engineering Student | Cybersecurity & Networking | Network Security & IT Infrastructure
 
-I'm a Computer Engineering student at Universidad Europea de Madrid, interested in understanding how software, hardware, operating systems and networks work together.
+I'm a third-year Computer Engineering student at Universidad Europea de Madrid, currently completing an Erasmus+ exchange at Hochschule der Medien (HdM) in Stuttgart, Germany.
 
-My background combines software development and hands-on hardware integration, while I'm increasingly focusing on **networking and cybersecurity**. I enjoy building projects, exploring how systems communicate, solving technical problems and developing practical skills through experimentation.
+My main professional interests are **cybersecurity, computer networking and IT infrastructure**, with a particular focus on network security, packet analysis, threat detection and secure systems engineering.
 
-I'm currently expanding my knowledge of networking, Python and cybersecurity through technical practice and personal projects.
+I develop my technical skills through hands-on personal projects, international academic collaborations and continuous learning.
 
----
-
-## 🧑‍💻 Technical Skills & Interests
-
-### 💻 Software Development
-- **Java:** Object-oriented programming and application development.
-- **Java Swing & JavaFX:** Desktop applications and graphical user interfaces.
-- **Maven:** Java project management and dependency handling.
-- **Python:** Programming fundamentals and continued learning, including preparation for PCAP certification.
-- **C++:** Programming fundamentals and object-oriented concepts.
-- **Dart & Flutter:** Currently learning Dart and Flutter to explore cross-platform mobile application development.
-
-### 🔌 Hardware & Embedded Systems
-- **ESP32:** Microcontroller-based projects and hardware integration.
-- **Serial Communication:** USB serial communication between software and embedded devices.
-- **Hardware–Software Integration:** Connecting Java applications with external hardware and peripherals.
-
-### 🌐 Networking & Systems
-- Networking fundamentals and network communication.
-- Cisco Packet Tracer for network simulation and practical exercises.
-- Interest in network infrastructure, protocols, troubleshooting and system administration.
-
-### 🔐 Cybersecurity
-- Practical cybersecurity labs and hands-on technical exercises.
-- Exploring defensive security, security monitoring and SOC workflows.
-- Learning about offensive security methodologies in controlled environments.
-- Interest in Python for security automation and log analysis.
-
-*My skills are continuously evolving, and I'm focused on turning theoretical knowledge into practical experience.*
+I'm currently seeking internship opportunities in **Cybersecurity, Networking and IT Infrastructure**.
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
 
-### 🤖 DrBot — Java & ESP32 Integration
-A Java desktop application built with Maven and Swing, integrating an ESP32-based fingerprint sensor through USB serial communication.
+### Networking
+- TCP/IP, IPv4, TCP/UDP, DNS and HTTP/HTTPS.
+- Network traffic analysis and packet inspection.
+- Wireshark and Scapy.
+- Cisco Packet Tracer.
+- Network infrastructure and troubleshooting fundamentals.
 
-**Technologies:** Java · Maven · Swing · ESP32 · Serial Communication
+### Cybersecurity
+- Network security fundamentals.
+- PCAP analysis and heuristic port scan detection.
+- Security monitoring and detection engineering fundamentals.
+- SIEM-inspired architecture design.
+- Learning offensive and defensive security methodologies in authorised environments.
 
-This project reflects my interest in application development, device communication and the integration of software with physical hardware.
+### Systems & Infrastructure
+- Linux fundamentals and command-line environments.
+- PostgreSQL and SQL.
+- Development and testing environment configuration.
+- Database integration and migrations.
 
-<!-- [View repository](https://github.com/DiegoDomSan) -->
+### Programming & Development
+- Python
+- Java
+- C++
+- JavaScript / TypeScript
+- FastAPI
+- Node.js / NestJS
+- REST APIs
+- Prisma
 
-### 🌐 Networking & Cybersecurity Labs
-Practical exercises and personal projects focused on understanding networks, system behavior and cybersecurity concepts.
-
-**Areas of interest:** Network simulation · Troubleshooting · Security fundamentals · Practical labs
-
-*Individual labs and tools will be linked here as they are documented and published.*
-
-<!-- 
-### 🖥️ JavaFX Adventure Project
-A JavaFX-based project exploring desktop application development and interactive user interfaces.
-
-**Technologies:** Java · JavaFX
-
-[Explore my repositories](https://github.com/DiegoDomSan?tab=repositories) 
--->
-
----
-
-## 🎯 Current Focus
-
-- Strengthening my foundations in networking and computer systems.
-- Developing my Python skills and preparing for PCAP certification.
-- Building practical cybersecurity knowledge through hands-on labs.
-- Improving my software development skills through personal projects.
-- Documenting projects clearly, including implementation decisions and lessons learned.
-
----
-
-## 🌍 Languages
-
-- **Spanish:** Native
-- **English:** C1 Advanced — Cambridge English
-- **German:** A1 (Currently studying in Germany, Stuttgart)
+### Engineering Tools
+- Git, GitHub and GitLab
+- Pytest and Ruff
+- Maven
+- Visual Studio Code
 
 ---
 
-## 🤝 Let's Connect
+## Featured Projects
 
-I'm interested in connecting with people working in software development, networking and cybersecurity, as well as exploring internship opportunities where I can learn, contribute and grow as an engineer.
+### Network Traffic Analyzer
 
-- **Email:** dieguitolucky1@icloud.com
-- **GitHub:** [DiegoDomSan](https://github.com/DiegoDomSan)
-- **LinkedIn:** [Diego Domínguez Sánchez](https://www.linkedin.com/in/diegodominguezsanchez/)
+**Personal Project | Python · Scapy**
+
+A Python-based network traffic analysis tool designed to inspect packet captures and extract network statistics.
+
+Implemented capabilities:
+- IPv4 and TCP/UDP packet analysis.
+- Source and destination IP statistics.
+- Destination port analysis.
+- Heuristic detection of potential port scanning activity.
+- Time-based analysis and TCP SYN indicators.
+
+**Focus:** Networking, packet analysis and network security.
+
+**Status:** Functional prototype.
+
+---
+
+### Security Log Analyzer
+
+**Personal Project | Python · FastAPI · Pytest**
+
+An ongoing cybersecurity engineering project inspired by Security Information and Event Management (SIEM) architectures.
+
+Current implementation:
+- Initial FastAPI backend foundation.
+- Health-check endpoint.
+- Automated endpoint testing.
+- Development and code quality tooling.
+
+Planned capabilities:
+- Security log ingestion and normalisation.
+- Rule-based threat detection.
+- Event correlation.
+- Security alert management.
+
+**Focus:** Security monitoring, SOC workflows and detection engineering.
+
+**Status:** Early development.
+
+---
+
+### DrBot — Backend Development
+
+**International Academic Project | NestJS · TypeScript · PostgreSQL · Prisma**
+
+Collaborative engineering project developed at Hochschule der Medien in Stuttgart, Germany.
+
+My contributions include:
+- Backend modules for reminders and medical records.
+- REST API development and input validation.
+- PostgreSQL integration and database migrations.
+- Development and testing environment configuration.
+- Collaborative development using GitLab and feature branches.
+
+**Focus:** Backend systems, database management and software engineering.
+
+---
+
+### UrbanFlow AI Robotics
+
+**International Academic Project | React · TypeScript · Three.js**
+
+An interdisciplinary engineering project focused on urban flood simulation and robotic intervention in a virtual city environment.
+
+My contributions include team coordination, 3D environment development, robotic interaction and collaborative software integration.
+
+**Focus:** Software engineering, robotics and interdisciplinary collaboration.
+
+[View repository](https://github.com/DiegoDomSan/UrbanFlow-AI-Robotics)
+
+---
+
+## Education
+
+### Universidad Europea de Madrid
+Bachelor's Degree in Computer Engineering  
+2024 – 2028 (Expected graduation)
+
+### Hochschule der Medien — Stuttgart, Germany
+Erasmus+ Exchange Programme  
+App Design & Development  
+October 2026 – February 2027
+
+---
+
+## Certifications & Languages
+
+- Cambridge English: C1 Advanced (CAE)
+- Spanish: Native
+- English: C1 Advanced
+- German: Elementary — Currently studying A1
+
+---
+
+## Current Focus
+
+- Computer networking and network infrastructure.
+- Network traffic analysis and network security.
+- Security monitoring and threat detection.
+- Linux and systems administration.
+- Python for cybersecurity engineering.
+- Offensive security methodologies.
+
+My long-term goal is to specialise in network security and offensive security while building strong foundations in defensive security, computer systems and infrastructure.
+
+---
+
+## Let's Connect
+
+I'm interested in internship opportunities, technical collaborations and connecting with professionals working in cybersecurity, networking and IT infrastructure.
+
+- [LinkedIn](https://www.linkedin.com/in/diegodominguezsanchez/)
+- [GitHub](https://github.com/DiegoDomSan)
